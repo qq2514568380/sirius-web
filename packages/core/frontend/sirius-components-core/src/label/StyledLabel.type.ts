@@ -47,13 +47,4 @@ export interface GQLStyledStringFragmentStyle {
 export type GQLUnderLineStyle = 'NONE' | 'SOLID' | 'DOUBLE' | 'DOTTED' | 'DASHED' | 'WAVY';
 
 export type GQLBorderStyle =
-  | 'NONE'
-  | 'HIDDEN'
-  | 'DOTTED'
-  | 'DASHED'
-  | 'SOLID'
-  | 'DOUBLE'
-  | 'GROOVE'
-  | 'RIDGE'
-  | 'INSET'
-  | 'OUTSET';
+  'NONE' | 'HIDDEN' | 'DOTTED' | 'DASHED' | 'SOLID' | 'DOUBLE' | 'GROOVE' | 'RIDGE' | 'INSET' | 'OUTSET';

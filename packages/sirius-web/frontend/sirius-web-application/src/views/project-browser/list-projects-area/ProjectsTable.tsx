@@ -51,7 +51,7 @@ export const ProjectsTable = ({
     muiTableBodyProps: () =>
       ({
         'data-testid': 'projects',
-      } as any),
+      }) as any,
     state: { globalFilter, isLoading: loading },
 
     enableGlobalFilter: true,

@@ -20,8 +20,8 @@ export const useExpression = (editingContextId: string, initialExpression: strin
   const defaultValue: string = initialExpression
     ? initialExpression
     : isSessionStorageAvailable()
-    ? window.sessionStorage.getItem(sessionStorageKey) ?? ''
-    : '';
+      ? (window.sessionStorage.getItem(sessionStorageKey) ?? '')
+      : '';
   const [state, setState] = useState<UseExpressionState>({
     expression: defaultValue,
   });
